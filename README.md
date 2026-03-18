@@ -17,7 +17,7 @@ Turn any idea into a full-stack app: **Idea → PRD → System Design → UI Des
 
 ### Prerequisites
 - Node.js 18+
-- A free [Groq API key](https://console.groq.com)
+- A free [](https://console.groq.com)
 
 ### 1. Install dependencies
 
