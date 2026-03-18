@@ -1,0 +1,6 @@
+{
+  "name": "@ai-app-builder/editor",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "description": "Monaco editor configuration and utilities for AI App Builder"
+}

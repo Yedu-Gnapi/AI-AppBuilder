@@ -1,0 +1,6 @@
+{
+  "name": "@ai-app-builder/ai",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "description": "AI prompt templates and generators for AI App Builder"
+}

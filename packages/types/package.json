@@ -1,0 +1,6 @@
+{
+  "name": "@ai-app-builder/types",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "description": "Shared TypeScript types for AI App Builder monorepo"
+}

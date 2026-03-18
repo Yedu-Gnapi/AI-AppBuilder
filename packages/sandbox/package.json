@@ -1,0 +1,6 @@
+{
+  "name": "@ai-app-builder/sandbox",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "description": "Sandbox preview engine for AI App Builder — generates interactive HTML previews"
+}
